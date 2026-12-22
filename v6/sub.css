@@ -65,3 +65,7 @@ dl{line-height:1.7}dt{font-size:1.6rem}dd{margin:4px 0 26px}
 @media (min-width:760.1px) and (min-aspect-ratio:1001/1000) and (max-height:760px){.vphoto{height:30svh}.vname{margin-top:14px}.vtext{line-height:1.6}.vlinks{margin-top:6px}.other{margin-top:4px}.other img{width:72px;height:48px}}
 @media (max-width:760px),(max-aspect-ratio:1/1){.vl{position:relative}.other{position:absolute;right:0;bottom:0;margin:0;flex-direction:column;align-items:flex-start;gap:5px;font-size:.84rem}.other span{border-width:1px;padding-bottom:2px}.other img{width:60px;height:40px}}
 .panel .cal{display:flex;flex-wrap:wrap;gap:0 18px;align-items:center;margin-top:8px;font-size:.92rem}.panel .cal a{min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:5px}
+
+/* 英語版：日付は「Jan 16」で横に長い */
+:lang(en) .cd{font-size:min(4.2vw,10svh)}:lang(en) .pd{font-size:min(12.6cqw,13svh)}:lang(en) .solo .cd{font-size:min(11vw,30svh,calc((100vw - 2*var(--m) - 4vw - var(--h)*.72)/4.2),calc((85svh - 430px)/.95))}:lang(en) dd [lang=ja]{white-space:nowrap}:lang(en) #plans .note a{display:inline-block}
+@media(max-width:760px),(max-aspect-ratio:1/1){:lang(en) .cd{font-size:2.3rem}:lang(en) .solo .cd{font-size:min(19vw,13svh)!important}}

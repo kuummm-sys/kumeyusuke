@@ -76,3 +76,7 @@ body[data-top] #nav a[aria-current]{color:var(--blue)}body[data-top=photo] #nav 
 .nogl #nav{position:absolute}}
 @media (min-width:760.1px) and (max-width:1180px) and (min-aspect-ratio:1001/1000){#listen #tracks{max-width:29vw}}
 .tools .en{background:var(--t);transition:background .3s;min-height:44px;min-width:44px;padding:0 10px;display:flex;align-items:center;justify-content:center;text-decoration:none}@media (hover:hover){.tools .en:hover{text-decoration:underline;text-underline-offset:5px}}
+/* 英語版：名前が長いぶん、メニューを右へ */
+@media (min-width:760.1px) and (min-aspect-ratio:1001/1000){:lang(en)>body .logo{font-size:1.4rem;white-space:nowrap}:lang(en)>body #nav{left:calc(var(--m) + 11rem)}}
+/* 英語版：字間の空きを詰め、案内板を同じ幅に収める */
+:lang(en)>body{word-spacing:-.2em}:lang(en) .big{text-wrap:balance}:lang(en) .ln{--c:calc((var(--cw)*17 + 34px - var(--n)*2px)/var(--n))}
