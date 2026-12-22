@@ -80,3 +80,7 @@ body[data-top] #nav a[aria-current]{color:var(--blue)}body[data-top=photo] #nav 
 @media (min-width:760.1px) and (min-aspect-ratio:1001/1000){:lang(en)>body .logo{font-size:1.4rem;white-space:nowrap}:lang(en)>body #nav{left:calc(var(--m) + 11rem)}}
 /* 英語版：字間の空きを詰め、案内板を同じ幅に収める */
 :lang(en)>body{word-spacing:-.2em}:lang(en) .big{text-wrap:balance}:lang(en) .ln{--c:calc((var(--cw)*17 + 34px - var(--n)*2px)/var(--n))}
+/* HOME の ABOUT：見出しなし、本文だけ */
+#about h2+p{margin-top:22px}
+@media (min-width:760.1px) and (min-aspect-ratio:1001/1000){#about .col p{font-size:clamp(1rem,1.25vw,1.4rem);line-height:1.85}}
+#about .col p{word-break:auto-phrase}
