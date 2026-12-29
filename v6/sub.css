@@ -69,3 +69,4 @@ dl{line-height:1.7}dt{font-size:1.6rem}dd{margin:4px 0 26px}
 /* 英語版：日付は「Jan 16」で横に長い */
 :lang(en) .cd{font-size:min(4.2vw,10svh)}:lang(en) .pd{font-size:min(12.6cqw,13svh)}:lang(en) .solo .cd{font-size:min(11vw,30svh,calc((100vw - 2*var(--m) - 4vw - var(--h)*.72)/4.2),calc((85svh - 430px)/.95))}:lang(en) dd [lang=ja]{white-space:nowrap}:lang(en) #plans .note a{display:inline-block}
 @media(max-width:760px),(max-aspect-ratio:1/1){:lang(en) .cd{font-size:2.3rem}:lang(en) .solo .cd{font-size:min(19vw,13svh)!important}}
+.gl .mv .pf{opacity:1}.jb{align-self:flex-start;margin-top:14px;min-height:46px;padding:0 20px}.jb[hidden]{display:none}
